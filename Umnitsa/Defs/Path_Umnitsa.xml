@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <VanillaPsycastsExpanded.PsycasterPathDef>
+    <defName>VPE_UmnitsaPath</defName>
+    <label>Умница</label>
+    <description>Её история начиналась с обычной попытки выжить после крушения, и даже когда приключение привели её в логово хтонической сущности - это был и близко не конец. Она обрела абсолютное понимание, и это изменило её навсегда.</description>
+    <background>UI/Paths/UmnitsaBackground</background> <iconPath>UI/Paths/UmnitsaIcon</iconPath> <order>100</order> </VanillaPsycastsExpanded.PsycasterPathDef>
+    <abilityDefs>
+        <li>Umnitsa_RenewingMist</li>
+        </abilityDefs>
+
+
+</Defs>

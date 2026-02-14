@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <VFECore.Abilities.AbilityDef ParentName="VPE_PsycastBase">
+    <defName>Umnitsa_RenewingMist</defName>
+    <label>Заживляющий туман</label>
+    <description>Окружает цель целебным туманом. Каждую секунду туман залечивает раны. Если цель полностью здорова, туман переносится на ближайшего раненого союзника в радиусе 30 метров.</description>
+    <iconPath>UI/Abilities/Umnitsa/RenewingMist</iconPath>
+    <abilityClass>UmnitsaPath.Ability_RenewingMist</abilityClass>
+    <castTime>60</castTime>
+    <range>25</range>
+    <distanceBasedRadius>true</distanceBasedRadius>
+    <radius>30</radius>
+    <targetRequired>true</targetRequired>
+    <targetParams>
+      <canTargetPawns>true</canTargetPawns>
+      <canTargetSelf>true</canTargetSelf>
+      <canTargetBuildings>false</canTargetBuildings>
+      <canTargetAnimals>true</canTargetAnimals>    
+      <canTargetMechs>false</canTargetMechs>
+    </targetParams>
+    <modExtensions>
+      <li Class="VanillaPsycastsExpanded.AbilityExtension_Psycast">
+        <path>VPE_Umnitsa_Path</path>
+        <level>1</level>
+        <order>1</order>
+        <psyfocusCost>0.02</psyfocusCost>
+        <entropyGain>20</entropyGain>
+      </li>
+    </modExtensions>
+  </VFECore.Abilities.AbilityDef>
+
+</Defs>

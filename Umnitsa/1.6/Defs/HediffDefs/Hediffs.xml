@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <HediffDef>
+    <defName>Umnitsa_RenewingMistHediff</defName>
+    <label>заживляющий туман</label>
+    <description>Псионический туман залечивает раны. Если носитель полностью здоров, туман ищет новую цель.</description>
+    <hediffClass>UmnitsaPath.Hediff_RenewingMist</hediffClass>
+    <defaultLabelColor>(0.5, 1.0, 0.83)</defaultLabelColor>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearAfterTicks>3600</disappearAfterTicks>
+        <showRemainingTime>True</showRemainingTime>
+      </li>
+      <li Class="HediffCompProperties_DisappearOnDeath" />
+    </comps>
+  </HediffDef>
+</Defs>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Umnitsa Path</name>
+  <author>Твоё Имя</author>
+  <packageId>Umnitsa.Path.VPE</packageId> <supportedVersions>
+    <li>1.4</li>
+    <li>1.5</li>
+    <li>1.6</li>
+  </supportedVersions>
+
+  <description>Добавляет путь "Умница" для Vanilla Psycasts Expanded. Уникальные способности, завязанные на силе Обелиска.</description>
+
+  <modDependencies>
+    <li>
+      <packageId>VanillaExpanded.VPE</packageId>
+      <displayName>Vanilla Psycasts Expanded</displayName>
+    </li>
+  </modDependencies>
+</ModMetaData>
